@@ -1,8 +1,10 @@
 # ¡Hola! Soy Alejo 👋
 
 ### 🚀 Estudiante del IES Miguel Herrero
+
 2º de Administración de Sistemas Informáticos y en la Red
 Actualmente tengo el grado medio de Sistemas Microinformáticos y Redes
+
 🥈 **2º puesto** en una competición española de AWS en Mislata
 
 ---
