@@ -13,7 +13,9 @@ Actualmente tengo el grado medio de Sistemas Microinformáticos y Redes
 
 **Lenguajes:**
 B2 Inglés
+
 HTML
+
 CSS
 
 ---
@@ -27,6 +29,8 @@ I hold an Intermediate Vocational Qualification in Microcomputer Systems and Net
 
 🥈 **2nd place** in a Spanish AWS competition in Mislata.
 
+---
+
 ### 🛠️ Languages & Tools
 Languages & Web:
 
@@ -35,3 +39,5 @@ English: B2 (Upper-Intermediate)
 HTML5
 
 CSS3
+
+---
